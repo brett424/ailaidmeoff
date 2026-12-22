@@ -16,7 +16,7 @@ export default function DisclaimerPage() {
         <section className="bg-navy pt-24 pb-16 text-center px-4">
           <p className="text-gold text-xs font-bold tracking-widest uppercase mb-3">Legal</p>
           <h1 className="font-serif text-4xl text-white mb-3">Disclaimer</h1>
-          <p className="text-white/40 text-sm">Effective Date: June 20, 2026</p>
+          <p className="text-white/40 text-sm">Effective Date: June 20, 2026 · Last updated: December 22, 2026</p>
         </section>
 
         {/* Content */}
@@ -44,7 +44,7 @@ export default function DisclaimerPage() {
                 It is not a substitute for professional mental health care.
               </p>
               <p>
-                Nothing on these sites — including courses, emails, articles, the scorecard, or any other content —
+                Nothing on these sites — including courses, emails, articles, or any other content —
                 constitutes a therapeutic relationship, clinical diagnosis, psychological assessment, or mental health advice.
               </p>
               <div className="bg-navy rounded-xl p-6 my-4">
@@ -103,7 +103,7 @@ export default function DisclaimerPage() {
 
             <LegalSection title="5. Educational and Informational Content Only">
               <p>
-                All articles, emails, videos, scorecard results, course materials, and other content on these
+                All articles, emails, videos, assessment results, course materials, and other content on these
                 sites are provided for <strong>educational and informational purposes only</strong>. This content
                 is not professional advice of any kind — psychological, medical, financial, legal, or otherwise —
                 and is not a substitute for individualized professional consultation appropriate to your specific situation.
@@ -126,7 +126,7 @@ export default function DisclaimerPage() {
 
             <LegalSection title="7. No Professional Relationship From Website Use">
               <p>
-                Visiting these sites, reading content, completing the scorecard, downloading resources, receiving
+                Visiting these sites, reading content, completing an assessment, downloading resources, receiving
                 email communications, or commenting on any content does <strong>not</strong> create a coaching
                 relationship, professional relationship, or any contractual relationship between you and Dr. Brett Blair.
               </p>
@@ -163,8 +163,8 @@ export default function DisclaimerPage() {
 
             <LegalSection title="11. Changes to This Disclaimer">
               <p>
-                I reserve the right to modify or update this Disclaimer at any time. The "Effective Date" at
-                the top of this page reflects when it was last updated. Continued use of these sites after any
+                I reserve the right to modify or update this Disclaimer at any time. The "Last updated" date at
+                the top of this page reflects when it was most recently revised. Continued use of these sites after any
                 changes constitutes your acceptance of the updated Disclaimer.
               </p>
             </LegalSection>

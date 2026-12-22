@@ -8,7 +8,6 @@ const navLinks = [
   { label: 'Next Steps', href: '#next-steps' },
   { label: 'Resources', href: '#resources' },
   { label: 'Programs', href: '#programs' },
-  { label: 'Take Assessment', href: '#assessment' },
   { label: 'About', href: '#about' },
 ]
 
@@ -65,10 +64,12 @@ export default function Nav() {
           {/* Desktop CTA */}
           <div className="hidden lg:block">
             <a
-              href="#assessment"
+              href="https://calendly.com/brett-flourishinmidlife/30min"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center px-5 py-2.5 bg-gold text-navy font-semibold text-sm rounded-md hover:bg-gold/90 transition-colors duration-200 whitespace-nowrap"
             >
-              Take the Free Assessment
+              Schedule a Conversation
             </a>
           </div>
 
@@ -104,11 +105,13 @@ export default function Nav() {
             ))}
             <div className="pt-3 mt-2 border-t border-white/10">
               <a
-                href="#assessment"
+                href="https://calendly.com/brett-flourishinmidlife/30min"
+              target="_blank"
+              rel="noopener noreferrer"
                 onClick={handleLinkClick}
                 className="block w-full text-center px-5 py-3 bg-gold text-navy font-semibold text-base rounded-md hover:bg-gold/90 transition-colors duration-200"
               >
-                Take the Free Assessment
+                Schedule a Conversation
               </a>
             </div>
           </nav>

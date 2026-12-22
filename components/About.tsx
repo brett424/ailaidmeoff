@@ -91,7 +91,7 @@ export default function About() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 text-charcoal/50 text-sm hover:text-charcoal/70 transition-colors duration-200"
               >
-                Assessments, courses &amp; transition resources &rarr; flourishinmidlife.com
+                Courses &amp; transition resources &rarr; flourishinmidlife.com
                 <ExternalLink size={14} strokeWidth={2} />
               </a>
             </div>

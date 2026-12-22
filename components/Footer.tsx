@@ -5,7 +5,7 @@ const quickLinks = [
   { label: 'Next Steps', href: '#next-steps' },
   { label: 'Resources', href: '#resources' },
   { label: 'Programs', href: '#programs' },
-  { label: 'Take Assessment', href: '#assessment' },
+  { label: 'Schedule a Conversation', href: 'https://calendly.com/brett-flourishinmidlife/30min' },
   { label: 'About', href: '#about' },
 ]
 
@@ -103,7 +103,7 @@ export default function Footer() {
                   className="inline-flex items-center gap-2 text-white/60 hover:text-gold text-sm transition-colors duration-200"
                 >
                   <ExternalLink size={14} strokeWidth={2} />
-                  Assessments &amp; courses → flourishinmidlife.com
+                  Courses &amp; resources → flourishinmidlife.com
                 </a>
               </li>
               <li>

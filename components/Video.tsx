@@ -43,12 +43,12 @@ export default function Video() {
           </video>
         </div>
 
-        {/* CTA — same destination as hero assessment button */}
+        {/* CTA — leads to the conversation section */}
         <a
-          href="#assessment"
+          href="#conversation"
           className="inline-flex items-center px-8 py-4 bg-gold text-navy font-bold text-base rounded-md hover:bg-gold/90 active:scale-95 transition-all duration-200 shadow-lg shadow-gold/20"
         >
-          Take the Free &ldquo;What Now?&rdquo; Assessment
+          Schedule a free 30-minute conversation
         </a>
       </div>
     </section>

@@ -6,8 +6,8 @@ const steps = [
     title: 'Process the Loss First',
     description:
       "What you're feeling is grief, not weakness. The research is clear: professionals who skip the emotional work stall out. Give yourself permission to feel the loss before you rush to fix it.",
-    linkHref: '#assessment',
-    linkLabel: 'Take the free assessment',
+    linkHref: 'https://calendly.com/brett-flourishinmidlife/30min',
+    linkLabel: 'Schedule a free conversation',
   },
   {
     number: '02',

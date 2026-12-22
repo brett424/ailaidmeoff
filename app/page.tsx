@@ -5,7 +5,7 @@ import Reality from '@/components/Reality'
 import NextSteps from '@/components/NextSteps'
 import Resources from '@/components/Resources'
 import Programs from '@/components/Programs'
-import Assessment from '@/components/Assessment'
+import Conversation from '@/components/Conversation'
 import About from '@/components/About'
 import Footer from '@/components/Footer'
 
@@ -20,7 +20,7 @@ export default function HomePage() {
         <NextSteps />
         <Resources />
         <Programs />
-        <Assessment />
+        <Conversation />
         <About />
       </main>
       <Footer />

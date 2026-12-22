@@ -16,7 +16,7 @@ export default function PrivacyPolicyPage() {
         <section className="bg-navy pt-24 pb-16 text-center px-4">
           <p className="text-gold text-xs font-bold tracking-widest uppercase mb-3">Legal</p>
           <h1 className="font-serif text-4xl text-white mb-3">Privacy Policy</h1>
-          <p className="text-white/40 text-sm">Effective Date: June 20, 2026</p>
+          <p className="text-white/40 text-sm">Effective Date: June 20, 2026 · Last updated: December 22, 2026</p>
         </section>
 
         {/* Content */}
@@ -41,11 +41,17 @@ export default function PrivacyPolicyPage() {
             <LegalSection title="2. What Information I Collect">
               <p className="font-semibold text-charcoal mb-2">Information you provide directly:</p>
               <ul>
-                <li><strong>Name and email address</strong> — when you complete the Transition Readiness Scorecard or contact me</li>
-                <li><strong>Scorecard responses</strong> — your answers to the 12 questions about your life transition, used to determine your result and personalize follow-up content</li>
+                <li><strong>Name and email address</strong> — when you contact me or sign up for emails</li>
                 <li><strong>Payment information</strong> — when you purchase a course; this is handled entirely by Stripe and Podia; I do not store your card details</li>
                 <li><strong>Messages</strong> — anything you send through the contact form</li>
               </ul>
+              <p className="font-semibold text-charcoal mt-4 mb-2">Previously collected assessment information:</p>
+              <p>
+                I previously offered the What Now? Scorecard. If you completed this assessment, I may retain the
+                information you provided, such as your name, email address, responses and assessment result. The
+                scorecard is no longer available. Historical records may be retained for internal business purposes
+                and for administration of existing communications. You can unsubscribe from marketing emails at any time.
+              </p>
               <p className="font-semibold text-charcoal mb-2 mt-4">Information collected automatically:</p>
               <ul>
                 <li><strong>Website usage data</strong> via Google Analytics — pages visited, time on site, general geographic region, device type, and referral source</li>
@@ -55,7 +61,7 @@ export default function PrivacyPolicyPage() {
 
             <LegalSection title="3. How I Use Your Information">
               <ul>
-                <li>To send your scorecard results and a follow-up email sequence designed to help you navigate your transition</li>
+                <li>To administer existing email communications, including honoring unsubscribe requests</li>
                 <li>To deliver online courses you have purchased</li>
                 <li>To send coaching content, articles, and newsletters — only with your consent, and you can unsubscribe anytime</li>
                 <li>To respond to questions or inquiries you send me</li>
@@ -69,7 +75,7 @@ export default function PrivacyPolicyPage() {
               <ul>
                 <li><strong>MailerLite</strong> — manages email subscriptions and automated sequences</li>
                 <li><strong>Google Analytics</strong> — website traffic analytics</li>
-                <li><strong>Google Sheets</strong> — stores scorecard responses for my internal review</li>
+                <li><strong>Google Sheets</strong> — holds historical records from the scorecard (no longer offered) for my internal review</li>
                 <li><strong>Stripe</strong> — processes course payments securely (PCI-DSS compliant)</li>
                 <li><strong>Podia</strong> — course delivery platform</li>
                 <li><strong>Netlify</strong> — website hosting and form processing</li>
@@ -79,10 +85,9 @@ export default function PrivacyPolicyPage() {
 
             <LegalSection title="5. Email Marketing">
               <p>
-                If you complete the scorecard or sign up for emails, you will be added to my mailing list and
-                receive coaching content related to life transitions. All emails comply with the CAN-SPAM Act.
-                You can <strong>unsubscribe at any time</strong> by clicking the unsubscribe link in any email.
-                I honor all unsubscribe requests promptly.
+                If you sign up for emails, you&apos;ll receive information and resources related to coaching, midlife
+                and life transitions. You can <strong>unsubscribe from marketing emails at any time</strong> using the
+                unsubscribe link included in those emails. I honor all unsubscribe requests promptly.
               </p>
             </LegalSection>
 
@@ -167,8 +172,8 @@ export default function PrivacyPolicyPage() {
 
             <LegalSection title="13. Changes to This Policy">
               <p>
-                I may update this Privacy Policy from time to time. The "Effective Date" at the top reflects
-                when it was last updated. Continued use of the sites after any changes constitutes acceptance
+                I may update this Privacy Policy from time to time. The "Last updated" date at the top reflects
+                when it was most recently revised. Continued use of the sites after any changes constitutes acceptance
                 of the updated policy.
               </p>
             </LegalSection>
