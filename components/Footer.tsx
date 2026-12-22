@@ -5,7 +5,7 @@ const quickLinks = [
   { label: 'Next Steps', href: '#next-steps' },
   { label: 'Resources', href: '#resources' },
   { label: 'Programs', href: '#programs' },
-  { label: 'Schedule a Conversation', href: 'https://calendly.com/brett-flourishinmidlife/30min' },
+  { label: 'Schedule a Conversation', href: 'https://calendly.com/brett-flourishinmidlife/ai-laid-me-off' },
   { label: 'About', href: '#about' },
 ]
 

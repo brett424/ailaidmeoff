@@ -21,7 +21,7 @@ export default function Conversation() {
           step might look like.
         </p>
         <a
-          href="https://calendly.com/brett-flourishinmidlife/30min"
+          href="https://calendly.com/brett-flourishinmidlife/ai-laid-me-off"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center px-10 py-4 bg-gold text-navy font-bold text-base rounded-md hover:bg-gold/90 active:scale-95 transition-all duration-200 shadow-lg shadow-gold/20"

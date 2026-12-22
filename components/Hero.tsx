@@ -41,7 +41,7 @@ export default function Hero() {
         {/* CTA Buttons */}
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-4">
           <a
-            href="https://calendly.com/brett-flourishinmidlife/30min"
+            href="https://calendly.com/brett-flourishinmidlife/ai-laid-me-off"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center px-8 py-4 bg-gold text-navy font-bold text-base rounded-md hover:bg-gold/90 active:scale-95 transition-all duration-200 shadow-lg shadow-gold/20 w-full sm:w-auto justify-center"

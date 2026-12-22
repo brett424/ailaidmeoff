@@ -6,7 +6,7 @@ const steps = [
     title: 'Process the Loss First',
     description:
       "What you're feeling is grief, not weakness. The research is clear: professionals who skip the emotional work stall out. Give yourself permission to feel the loss before you rush to fix it.",
-    linkHref: 'https://calendly.com/brett-flourishinmidlife/30min',
+    linkHref: 'https://calendly.com/brett-flourishinmidlife/ai-laid-me-off',
     linkLabel: 'Schedule a free conversation',
   },
   {
@@ -14,7 +14,7 @@ const steps = [
     title: 'Secure Your Financial Foundation',
     description:
       "Job loss triggers financial fear — and fear leads to costly mistakes. Cashing out retirement accounts early, taking the first offer just for the paycheck, making decisions you'll regret. Before you touch your 401k or make any major money moves, let's have a quick conversation. I'll help you think it through and point you to the right resources.",
-    linkHref: 'https://calendly.com/brett-flourishinmidlife/30min',
+    linkHref: 'https://calendly.com/brett-flourishinmidlife/ai-laid-me-off',
     linkLabel: "Let's think this through together",
   },
   {
@@ -22,7 +22,7 @@ const steps = [
     title: 'Build AI Fluency — Fast',
     description:
       "You don't need to become an engineer. I'm a psychologist who turned 65 and rebuilt an entire business using AI — starting from zero. The barrier isn't technical. It's psychological. If I can do it, I can show you the door. The rest is up to you.",
-    linkHref: 'https://calendly.com/brett-flourishinmidlife/30min',
+    linkHref: 'https://calendly.com/brett-flourishinmidlife/ai-laid-me-off',
     linkLabel: "Let's talk about what's possible",
   },
   {
@@ -30,7 +30,7 @@ const steps = [
     title: 'Redesign Your Next Chapter',
     description:
       "This is not the time for desperation. It is the time for intentionality. What do you actually want the next chapter to look like? That question deserves a real answer.",
-    linkHref: 'https://calendly.com/brett-flourishinmidlife/30min',
+    linkHref: 'https://calendly.com/brett-flourishinmidlife/ai-laid-me-off',
     linkLabel: "Let's design your next chapter",
   },
 ]

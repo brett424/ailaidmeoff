@@ -64,7 +64,7 @@ export default function Nav() {
           {/* Desktop CTA */}
           <div className="hidden lg:block">
             <a
-              href="https://calendly.com/brett-flourishinmidlife/30min"
+              href="https://calendly.com/brett-flourishinmidlife/ai-laid-me-off"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center px-5 py-2.5 bg-gold text-navy font-semibold text-sm rounded-md hover:bg-gold/90 transition-colors duration-200 whitespace-nowrap"
@@ -105,7 +105,7 @@ export default function Nav() {
             ))}
             <div className="pt-3 mt-2 border-t border-white/10">
               <a
-                href="https://calendly.com/brett-flourishinmidlife/30min"
+                href="https://calendly.com/brett-flourishinmidlife/ai-laid-me-off"
               target="_blank"
               rel="noopener noreferrer"
                 onClick={handleLinkClick}
